@@ -16,7 +16,8 @@
     "compile": "tsc -p tsconfig.json",
     "clean": "rimraf dist",
     "ts": "ts-node",
-    "mock:server": "json-server ./mocks/mock-server-data.json --port 3123"
+    "mock:server": "json-server ./mocks/mock-server-data.json --port 3123",
+    "start:dev": "npm run build && node ./dist/main.js | pino-pretty --colorize --translateTime SYS:standard"
   },
   "devDependencies": {
     "@types/node": "18.17.17",
@@ -25,6 +26,7 @@
     "eslint": "8.49.0",
     "eslint-config-htmlacademy": "9.1.1",
     "json-server": "0.17.4",
+    "pino-pretty": "11.3.0",
     "rimraf": "5.0.1",
     "ts-node": "10.9.1",
     "tslib": "2.8.1",
